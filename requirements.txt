@@ -1,0 +1,14 @@
+fastapi
+uvicorn[standard]
+sqlalchemy[asyncio]
+asyncpg
+alembic
+redis
+python-jose[cryptography]
+pydantic-settings
+python-dotenv
+httpx
+pytest
+pytest-asyncio
+
+phonenumbers
